@@ -1,0 +1,45 @@
+
+name: "💡 Предложить улучшение"
+description: "Новые функции, идеи и замечания по удобству работы."
+title: "[Предложение] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что помогаете развивать CivilVolume Studio!
+
+        Здесь принимаются предложения по улучшению программы.
+
+        Сообщения об ошибках и диагностические архивы
+        направляйте на civilstudio@inbox.ru.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Категория предложения
+      options:
+        - Новая функция
+        - Улучшение интерфейса
+        - Оформление картограмм
+        - Удобство работы
+        - Производительность
+        - Другое
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Ваше предложение
+      description: Что вы хотели бы изменить или добавить?
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Практическая польза
+      description: Как это улучшит вашу повседневную работу?
+    validations:
+      required: false
