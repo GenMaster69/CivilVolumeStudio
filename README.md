@@ -1,9 +1,12 @@
 
 <div align="center">
 
+<img src="./banner.png" alt="CivilVolume Studio" width="100%">
+
 # CIVILVOLUME STUDIO
 
 ### Инженерная точность. Свобода проектирования.
+
 
 ![Status](https://img.shields.io/badge/STATUS-BETA-orange?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-Windows%20x64-0078D4?style=for-the-badge)
